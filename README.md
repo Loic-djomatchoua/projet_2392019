@@ -164,6 +164,7 @@ TABLE(Livre, "Livre") {
    *date_publication: date
    *genre: VARCHAR(100)
    *PK(FK(id_membre)): INT
+   *PK(FK(id_categorie)) : INT
 }
 
 TABLE(Membre,"Membre") {
