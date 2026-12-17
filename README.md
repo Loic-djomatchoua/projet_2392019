@@ -225,7 +225,7 @@ Membre "1" -- "0..*" Emprunt : membre_id
 Bibliothecaire "1" -- "0..*" Livre : id_biblio
 Membre "0" -- "0..*" Amende : id_membre
 Emprunt "1" -- "0..*" Reservation : id_emprunt
-Livre "1" -- "0..*" Categorie : id_livre
+Livre "1" -- "0..*" Categorie : id_categorie
 Livre "1" -- "0..*" Exemplaire : id_livre
 Membre "1" -- "0..*" Reservation : id_membre
 Emprunt "1" -- "1" Amende : id_emprunt
